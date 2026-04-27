@@ -1,4 +1,4 @@
-# Lost and Found App (SIT331)
+# Lost and Found App (SIT305)
 
 This project is an Android application developed for SIT331. The purpose of the app is to allow users to create, view, and manage lost and found item listings using a local SQLite database.
 
